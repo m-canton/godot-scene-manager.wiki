@@ -40,6 +40,10 @@ In this case, the loading screen has a minimum time of 0.5 seconds. It has a min
 
 While writing this wiki, it has occurred to me that you cannot pass properties to the loading screen. Therefore it could be an optional argument after the minimum time. It will not be entered if the minimum time is not changed.
 
+## Custom loading screen
+
+You can extend LoadingScreenBase to create your amazing loading screen. You must override methods to change the behavior.
+
 # Applications
 
 When is this plugin useful? Maybe I can think about more things later, for now I have the following in mind:
