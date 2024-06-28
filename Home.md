@@ -10,7 +10,21 @@ SceneManager.change_scene_to_file("your_tscn_path", {
 })
 ```
 
-The previous code loads the scene and sets the property `my_next_scene_property` with the value `"a value"`.
+The previous code loads the scene and sets the property `my_next_scene_property` with the value `"a value"`. In the same way, you can offer a packedscene with the following alternative code:
+
+```gdscript
+SceneManager.change_scene_to_packed(your_packed_scene, {
+    my_next_scene_property = "a value",
+})
+```
+
+If you need to reload a scene, you can use:
+
+```gdscript
+SceneManager.reload_current_scene({
+    my_next_scene_property = "a value",
+})
+```
 
 # Background Loading
 
