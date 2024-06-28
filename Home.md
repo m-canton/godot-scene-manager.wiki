@@ -2,7 +2,7 @@ Welcome to the godot-scene-manager wiki!
 
 # Introduction
 
-This repository stores a Godot plugin which adds extra options to adds extra options to the limited global functions for changing scenes. The main feature is to set properties for the next scene from the previous scene. To be able to use this functionality, there is the SceneManager autoload with some methods.
+This repository stores a Godot plugin which adds extra options to adds extra options to the limited SceneTree methods for changing scenes. The main feature is to set properties for the next scene from the previous scene. To be able to use this functionality, there is the SceneManager autoload with some methods.
 
 ```gdscript
 SceneManager.change_scene_to_file("your_tscn_path", {
