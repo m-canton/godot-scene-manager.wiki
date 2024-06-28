@@ -44,7 +44,11 @@ You can also observe a fourth argument. It works the same as the second `propert
 
 ## Custom loading screen
 
-You can extend LoadingScreenBase to create your amazing loading screen. You must override methods to change the behavior.
+You can extend LoadingScreenBase to create your amazing loading screen. You must override methods to change the behavior:
+
+- `_get_range_object` Returns a object with `value` property, which indicates the loading progress. `value` must be a float and takes values between `0.0` and `100.0`.
+- `_get_tween_duration` Time it takes to reach the new value.
+- `handle_load_error` This is called when scene cannot be loaded. You can use it to show an error on loading screen.
 
 # Applications
 
