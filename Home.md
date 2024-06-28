@@ -1,0 +1,23 @@
+Welcome to the godot-scene-manager wiki!
+
+# Introduction
+
+This repository stores a Godot plugin which adds extra options to adds extra options to the limited global functions for changing scenes. The main feature is to set properties for the next scene from the previous scene. To be able to use this functionality, there is the SceneManager autoload with some methods.
+
+```gdscript
+SceneManager.change_scene_to_file("your_tscn_path", {
+    my_next_scene_property = "a value",
+})
+```
+
+The previous code loads the scene and sets the property `my_next_scene_property` with the value `"a value"`.
+
+# Background Loading
+
+I saw the possibility of loading a packedscene in the background using ResourceLoader.load_threaded_request, so I wanted to take advantage of this in case you work with very large scenes (at least I haven't gotten to something like that yet). But I've seen people wanting this, so I've tried to add it, as well as putting in a custom loading screen. In principle, the loading screen is unique, you cannot choose several in a simple way, it can produce errors. I've played several games, and I don't usually see different loading screens, so I'll leave it at that for now.
+
+# Applications
+
+When is this plugin useful? Maybe I can think about more things later, for now I have the following in mind:
+
+- You have a map where your player moves and you did other amazing scene for your battle. Maybe your map scene has the data to load the battle scene, therefore you pass the data as an initial variable in the battle scene. This way, in your root node script, you handle that data in your `_ready` method.
