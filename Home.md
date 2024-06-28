@@ -40,7 +40,7 @@ SceneManager.change_scene_to_file("your_tscn_path", {}, 0.5, {
 
 In this case, the loading screen has a minimum time of 0.5 seconds. It has a minimum time of 0.5 seconds. If the PackedScene takes longer, it will last longer, but if it is loaded earlier, it will wait until this time has elapsed.
 
-You can also observe a fourth argument. It works the same as the second 'properties' argument but this is passed to the loading screen.
+You can also observe a fourth argument. It works the same as the second `properties` argument but this is passed to the loading screen.
 
 ## Custom loading screen
 
