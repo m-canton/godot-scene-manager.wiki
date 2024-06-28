@@ -33,12 +33,14 @@ I saw the possibility of loading a `PackedScene` in the background using Resourc
 That said, it only makes sense for the method `SceneManager.change_scene_to_file`, which has the optional argument called `min_duration`. It indicates the minimum loading scene time. I think this is reasonable because it makes no sense to see the loading screen as a flash. Example:
 
 ```gdscript
-SceneManager.change_scene_to_file("your_tscn_path", {}, 0.5)
+SceneManager.change_scene_to_file("your_tscn_path", {}, 0.5, {
+    loading_screen_property = "a value"
+})
 ```
 
 In this case, the loading screen has a minimum time of 0.5 seconds. It has a minimum time of 0.5 seconds. If the PackedScene takes longer, it will last longer, but if it is loaded earlier, it will wait until this time has elapsed.
 
-While writing this wiki, it has occurred to me that you cannot pass properties to the loading screen. Therefore it could be an optional argument after the minimum time. It will not be entered if the minimum time is not changed.
+While writing this wiki, it has occurred to me that you cannot pass properties to the loading screen. Therefore it could be an optional argument after the minimum time. It will not be entered if the minimum time is not changed. You can also observe a fourth argument. It works the same as the second 'properties' argument but this is passed to the loading screen.
 
 ## Custom loading screen
 
