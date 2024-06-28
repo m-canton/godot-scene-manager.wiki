@@ -52,4 +52,4 @@ When is this plugin useful? Maybe I can think about more things later, for now I
 
 - You have a map where your player moves and you did other amazing scene for your battle. Maybe your map scene has the data to load the battle scene, therefore you pass the data as an initial variable in the battle scene. This way, in your root node script, you handle that data in your `_ready` method.
 
-- Loading big scenes. When you change the scene using the path, the PackedScene can be loaded in the background adding a `min_duration` value greater than `0`.
+- Loading big scenes. When you change the scene using the path, the PackedScene can be loaded in the background adding a `min_duration` value greater than `0.0`.
