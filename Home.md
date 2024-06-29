@@ -26,7 +26,7 @@ SceneManager.reload_current_scene({
 })
 ```
 
-I'll try to keep method names like SceneTree methods. If it changes their names in future Godot versions, I also change them.
+I'll try to keep method names like SceneTree methods. If the names change in future Godot releases, I also change them.
 
 # Background Loading
 
