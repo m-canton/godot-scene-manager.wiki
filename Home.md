@@ -52,7 +52,7 @@ You can extend LoadingScreenBase to create your amazing loading screen. You must
 - `_get_tween_duration` Time it takes to reach the new value.
 - `handle_load_error` This is called when scene cannot be loaded. You can use it to show an error on loading screen.
 
-You must set your custom loading screen path in `addons/scene_manager/loading_screen` project setting (you can find it in Project Settings window).
+You must set your custom loading screen path in `addons/scene_manager/loading_screen` project setting (you can find it in Project Settings window). SceneManager will load your loading screen next time you run your project.
 
 # Applications
 
