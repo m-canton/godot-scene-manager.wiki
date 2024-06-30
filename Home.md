@@ -44,6 +44,21 @@ In this case, the loading screen has a minimum time of 0.5 seconds. If the Packe
 
 You can also observe a fourth argument. It works the same as the second `properties` argument but this is passed to the loading screen.
 
+## Appending dependencies
+
+You can load extra resources to pass to next scene properties. You must use `LoadingScreenDependencyRef` which returns the `SceneManager.append_dependency` method in your `properties` dictionary values. All these classes are parsed with the resources that are loaded in the background. It supports this in array and dictionaries values too, but it doesn't work with object properties.
+
+```gdscript
+var ref := SceneManager.append_dependency("my_character_data.tres")
+SceneManager.change_scene_to_file("my_scene.tscn", 1.0, {
+    characters = [
+        ref,
+    ],
+})
+```
+
+When the next scene is in the scene tree, parse `ref` with the resource and set the `characters` property.
+
 ## Custom loading screen
 
 You can extend LoadingScreenBase to create your amazing loading screen. You must override methods to change the behavior:
