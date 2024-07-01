@@ -5,7 +5,7 @@ Welcome to the godot-scene-manager wiki!
 This repository stores a Godot plugin which adds extra options to adds extra options to the limited SceneTree methods for changing scenes. The main feature is to set properties for the next scene from the previous scene. To be able to use this functionality, there is the SceneManager autoload with some methods.
 
 ```gdscript
-SceneManager.change_scene_to_file("your_tscn_path", {
+SceneManager.change_scene_to_file("my_scene.tscn", {
     my_next_scene_property = "a value",
 })
 ```
@@ -13,7 +13,7 @@ SceneManager.change_scene_to_file("your_tscn_path", {
 The previous code loads the scene and sets the property `my_next_scene_property` with the value `"a value"`. In the same way, you can offer a `PackedScene` with the following alternative code:
 
 ```gdscript
-SceneManager.change_scene_to_packed(your_packed_scene, {
+SceneManager.change_scene_to_packed(my_packed_scene, {
     my_next_scene_property = "a value",
 })
 ```
@@ -35,7 +35,7 @@ I saw the possibility of loading a `PackedScene` in the background using `Resour
 That said, it only makes sense for the method `SceneManager.change_scene_to_file`, which has the optional argument called `min_duration`. It indicates the minimum loading scene time. I think this is reasonable because it makes no sense to see the loading screen as a flash. Example:
 
 ```gdscript
-SceneManager.change_scene_to_file("your_tscn_path", {}, 0.5, {
+SceneManager.change_scene_to_file("my_scene.tscn", {}, 0.5, {
     loading_screen_property = "a value"
 })
 ```
