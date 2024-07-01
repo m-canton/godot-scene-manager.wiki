@@ -22,7 +22,7 @@ If you need to reload a scene, you can use:
 
 ```gdscript
 SceneManager.reload_current_scene({
-    my_next_scene_property = "a value",
+    my_current_scene_property = "a value",
 })
 ```
 
