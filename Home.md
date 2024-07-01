@@ -68,6 +68,19 @@ You can extend LoadingScreenBase to create your amazing loading screen. You must
 
 You must set your custom loading screen path in `addons/scene_manager/loading_screen` project setting (you can find it in Project Settings window). SceneManager will load your loading screen when you run your project next time.
 
+```gdscript
+extends LoadingScreenBase
+
+func _get_range_object() -> Object:
+    return $MyRangeNode
+
+func _get_tween_duration() -> float:
+    return 0.1
+
+func handle_load_error() -> void:
+    $MyErrorLabel.text = "Scene cannot load..."
+```
+
 # Applications
 
 When is this plugin useful? Maybe I can think about more things later, for now I have the following in mind:
