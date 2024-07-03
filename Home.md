@@ -81,6 +81,8 @@ func handle_load_error() -> void:
     $MyErrorLabel.text = "Scene cannot load..."
 ```
 
+Since version 1.4, you can set a default loading screen with `SceneManager.set_loading_screen()` where `type` param must be `SceneManager.LoadingScreenType.DEFAULT`. `ONE_SHOT` type uses the loading screen on one load, after returns to default screen. `PERSIST` type is used until `SceneManager.set_loading_screen()` or `SceneManager.reset_loading_screen()`.
+
 # Applications
 
 When is this plugin useful? Maybe I can think about more things later, for now I have the following in mind:
