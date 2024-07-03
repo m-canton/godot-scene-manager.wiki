@@ -30,7 +30,7 @@ SceneManager.reload_current_scene({
 
 # Background Loading
 
-I saw the possibility of loading a `PackedScene` in the background using `ResourceLoader.load_threaded_request`, so I wanted to take advantage of this in case you work with very large scenes (at least I haven't gotten to something like that yet). But I've seen people wanting this, so I've tried to add it, as well as putting in a custom loading screen. In principle, the loading screen is unique, you cannot choose several in a simple way, it can produce errors. I've played several games, and I don't usually see different loading screens, so I'll leave it at that for now.
+I saw the possibility of loading a `PackedScene` in the background using `ResourceLoader.load_threaded_request`, so I wanted to take advantage of this in case you work with very large scenes (at least I haven't gotten to something like that yet). But I've seen people wanting this, so I've tried to add it, as well as putting in a custom loading screen.
 
 That said, it only makes sense for the method `SceneManager.change_scene_to_file`, which has the optional argument called `min_duration`. It indicates the minimum loading scene time. I think this is reasonable because it makes no sense to see the loading screen as a flash. Example:
 
