@@ -51,12 +51,12 @@ You can load extra resources to pass to next scene properties. You must use `Loa
 ```gdscript
 SceneManager.change_scene_to_file("my_scene.tscn", {
     characters = [
-        SceneManager.append_dependency("my_character_data.tres"),
+        SceneManager.append_resource("my_character_data.tres"),
     ],
 }, 1.0)
 ```
 
-When the next scene is in the scene tree, parse `ref` with the resource and set the `characters` property.
+When the next scene is in the scene tree, parse `ref` with the resource and set the `characters` property. You can use `SceneManager.reset_options()` to remove options which includes to remove appended resources.
 
 ## Custom loading screen
 
