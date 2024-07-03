@@ -46,7 +46,7 @@ You can also observe a fourth argument. It works the same as the second `propert
 
 ## Appending dependencies
 
-You can load extra resources to pass to next scene properties. You must use `LoadingScreenDependencyRef` which returns the `SceneManager.append_dependency` method in your `properties` dictionary values. All these classes are parsed with the resources that are loaded in the background. It supports this in array and dictionaries values too, but it doesn't work with object properties.
+You can load extra resources to pass to next scene properties. You must use `SceneManagerResourceRef` which returns the `SceneManager.append_resource` method in your `properties` dictionary values. All these classes are parsed with the resources that are loaded in the background. It supports this in array and dictionaries values too, but it doesn't work with object properties.
 
 ```gdscript
 SceneManager.change_scene_to_file("my_scene.tscn", {
@@ -60,7 +60,7 @@ When the next scene is in the scene tree, parse `ref` with the resource and set 
 
 ## Custom loading screens
 
-You can extend LoadingScreenBase to create your amazing loading screen. You must override methods to change the behavior:
+You can extend `LoadingScreen` to create your amazing loading screen. You must override methods to change the behavior:
 
 - `_get_range_object` Returns a object with `value` property, which indicates the loading progress. `value` must be a float and takes values between `0.0` and `100.0`.
 - `_get_tween_duration` Time it takes to reach the new value.
@@ -69,7 +69,7 @@ You can extend LoadingScreenBase to create your amazing loading screen. You must
 You can set your custom loading screen path in `addons/scene_manager/loading_screen` project setting (you can find it in Project Settings window). SceneManager will load your loading screen when you run your project next time.
 
 ```gdscript
-extends LoadingScreenBase
+extends LoadingScreen
 
 func _get_range_object() -> Object:
     return $MyRangeNode
@@ -81,7 +81,7 @@ func handle_load_error() -> void:
     $MyErrorLabel.text = "Scene cannot load..."
 ```
 
-Since version 1.4, you also can set a default loading screen with `SceneManager.set_loading_screen()` where `type` param must be `SceneManager.LoadingScreenType.DEFAULT`. `ONE_SHOT` type uses the loading screen on one load, after default screen is set. `PERSIST` type is used until `SceneManager.set_loading_screen()`, `SceneManager.set_loading_screen_from_packed()` or `SceneManager.reset_loading_screen()` calls.
+Since version 1.4, you also can set a default loading screen with `SceneManager.set_loading_screen()` where `type` param must be `LoadingScreen.Type.DEFAULT`. `ONE_SHOT` type uses the loading screen on one load, after default screen is set. `PERSIST` type is used until `SceneManager.set_loading_screen()`, `SceneManager.set_loading_screen_from_packed()` or `SceneManager.reset_loading_screen()` calls.
 
 # Applications
 
