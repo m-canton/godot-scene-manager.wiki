@@ -58,7 +58,7 @@ SceneManager.change_scene_to_file("my_scene.tscn", {
 
 When the next scene is in the scene tree, parse `ref` with the resource and set the `characters` property. You can use `SceneManager.reset_options()` to remove options which includes to remove appended resources.
 
-## Custom loading screen
+## Custom loading screens
 
 You can extend LoadingScreenBase to create your amazing loading screen. You must override methods to change the behavior:
 
