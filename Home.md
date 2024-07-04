@@ -66,8 +66,6 @@ You can extend `LoadingScreen` to create your amazing loading screen. You must o
 - `_get_tween_duration` Time it takes to reach the new value.
 - `handle_load_error` This is called when scene cannot be loaded. You can use it to show an error on loading screen.
 
-You can set a default loading screen with `SceneManager.set_loading_screen()` where `type` param must be `LoadingScreen.Type.DEFAULT`. `ONE_SHOT` type uses the loading screen on one load, after default screen is set. `PERSIST` type is used until `SceneManager.set_loading_screen()`, `SceneManager.set_loading_screen_from_packed()` or `SceneManager.reset_loading_screen()` calls.
-
 ```gdscript
 extends LoadingScreen
 
@@ -80,6 +78,11 @@ func _get_tween_duration() -> float:
 func handle_load_error() -> void:
     $MyErrorLabel.text = "Scene cannot load..."
 ```
+
+You can set your custom one using `SceneManager.set_loading_screen()` method which has `type` param to indicate how to use this loading screen:
+- `LoadingScreen.Type.DEFAULT`. Replaces the current loading screen.
+- `LoadingScreen.Type.PERSIST`. Uses it on next loads until `SceneManager.set_loading_screen()`, `SceneManager.set_loading_screen_from_packed()` or `SceneManager.reset_loading_screen()` calls.
+- `LoadingScreen.Type.ONE_SHOT`. Uses it on one load. After setting the default loading screen.
 
 # Applications
 
