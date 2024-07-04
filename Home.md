@@ -51,7 +51,8 @@ You can load extra resources to pass to next scene properties. You must use `Sce
 ```gdscript
 SceneManager.change_scene_to_file("my_scene.tscn", {
     characters = [
-        SceneManager.append_resource("my_character_data.tres"),
+        SceneManager.append_resource("my_character1.tres"),
+        SceneManager.append_resource("my_character2.tres"),
     ],
 }, 1.0)
 ```
