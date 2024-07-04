@@ -81,7 +81,7 @@ func handle_load_error() -> void:
 
 You can use your custom one by calling the `SceneManager.set_loading_screen()` method which has a `type` param to indicate how to use this loading screen:
 - `LoadingScreen.Type.DEFAULT`. Replaces the default loading screen and uses it on next loads.
-- `LoadingScreen.Type.PERSIST`. Uses it on next loads until other loading screen is set.
+- `LoadingScreen.Type.PERSIST`. Uses it on next loads until other loading screen is set. You also can use `SceneManager.reset_loading_screen()` to set the default loading screen.
 - `LoadingScreen.Type.ONE_SHOT`. Uses it on one load. After setting the default loading screen.
 
 So you must use `SceneManager.set_loading_screen()` in your main scene.
