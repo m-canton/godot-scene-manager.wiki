@@ -79,7 +79,7 @@ func handle_load_error() -> void:
     $MyErrorLabel.text = "Scene cannot load..."
 ```
 
-You can use your custom one by calling `SceneManager.set_loading_screen()` method which has `type` param to indicate how to use this loading screen:
+You can use your custom one by calling the `SceneManager.set_loading_screen()` method which has `type` param to indicate how to use this loading screen:
 - `LoadingScreen.Type.DEFAULT`. Replaces the current loading screen.
 - `LoadingScreen.Type.PERSIST`. Uses it on next loads until `SceneManager.set_loading_screen()`, `SceneManager.set_loading_screen_from_packed()` or `SceneManager.reset_loading_screen()` calls.
 - `LoadingScreen.Type.ONE_SHOT`. Uses it on one load. After setting the default loading screen.
