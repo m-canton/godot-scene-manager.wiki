@@ -85,7 +85,7 @@ You can use your custom one by calling the `SceneManager.set_loading_screen()` m
 - `LoadingScreen.Type.PERSIST`. Uses it on next loads until other loading screen is set. You also can use `SceneManager.reset_loading_screen()` to set the default loading screen.
 - `LoadingScreen.Type.ONE_SHOT`. Uses it on one load. After setting the default loading screen.
 
-So you must use `SceneManager.set_loading_screen()` in your main scene.
+So you can use `SceneManager.set_loading_screen()` in your main scene to set a default loading screen.
 
 # Applications
 
