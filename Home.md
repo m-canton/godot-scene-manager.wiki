@@ -85,7 +85,7 @@ You can use your custom one by calling the `SceneManager.set_loading_screen()` m
 - `LoadingScreen.Type.PERSIST`. Uses it on next loads until other loading screen is set. You also can use `SceneManager.reset_loading_screen()` to set the default loading screen.
 - `LoadingScreen.Type.ONE_SHOT`. Uses it on one load. After setting the default loading screen.
 
-So you can use `SceneManager.set_loading_screen()` in your main scene to set a default loading screen.
+So you can use `SceneManager.set_loading_screen()` in your main scene to set a default loading screen or the most efficient would be to change the value of the project setting `addons/scene_manager/loading_screen/default_scene_path`. When SceneManager is ready, it has loaded the packed scene from the setting value.
 
 # Applications
 
