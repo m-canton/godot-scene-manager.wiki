@@ -44,7 +44,7 @@ In this case, the loading screen has a minimum time of 0.5 seconds. If the Packe
 
 You can also observe a fourth argument. It works the same as the second `properties` argument but this is passed to the loading screen.
 
-## Appending dependencies
+## Appending resources
 
 You can load extra resources to pass to next scene properties. You must use `SceneManagerResourceRef` which returns the `SceneManager.append_resource` method in your `properties` dictionary values. All these classes are parsed with the resources that are loaded in the background. It supports this in `Array` and `Dictionary` values too, but it doesn't work with object properties. Since it checks all arrays and dictionaries (supporting cyclic references which are checked once) it is advisable not to include large amounts of data in the properties parameter.
 
