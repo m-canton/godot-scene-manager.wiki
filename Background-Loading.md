@@ -12,7 +12,7 @@ In this case, the loading screen has a minimum time of 0.5 seconds. If the Packe
 
 You can also observe a fourth argument. It works the same as the second `properties` argument but this is passed to the loading screen.
 
-# Custom Loading Screens
+# Loading Screens
 
 You can extend `LoadingScreen` to create your amazing loading screen. You must override methods to change the behavior:
 
