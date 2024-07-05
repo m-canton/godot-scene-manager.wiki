@@ -24,13 +24,13 @@ You can extend `LoadingScreen` to create your amazing loading screen. You must o
 extends LoadingScreen
 
 func _get_range_object() -> Object:
-    return $MyRangeNode
+    return get_node("MyRangeNode")
 
 func _get_tween_duration() -> float:
     return 0.1
 
 func handle_load_error() -> void:
-    $MyErrorLabel.text = "Scene cannot load..."
+    get_node("MyErrorLabel").text = "Scene cannot load..."
 ```
 
 You can use your custom one by calling the `SceneManager.set_loading_screen()` method which has a `type` param to indicate how to use this loading screen:
