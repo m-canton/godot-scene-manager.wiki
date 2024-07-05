@@ -1,6 +1,6 @@
 I saw the possibility of loading a `PackedScene` in the background using `ResourceLoader.load_threaded_request`, so I wanted to take advantage of this in case you work with very large scenes (at least I haven't gotten to something like that yet). But I've seen people wanting this, so I've tried to add it, as well as putting in a custom loading screen.
 
-That said, it only makes sense for the method `SceneManager.change_scene_to_file`, which has the optional argument called `min_duration`. It indicates the minimum loading scene time. I think this is reasonable because it makes no sense to see the loading screen as a flash. Example:
+That said, it only makes sense for the method `SceneManager.change_scene_to_file`, which has the optional param called `min_duration`. It indicates the minimum loading scene time. I think this is reasonable because it makes no sense to see the loading screen as a flash. Example:
 
 ```gdscript
 SceneManager.change_scene_to_file("my_scene.tscn", {}, 0.5, {
@@ -10,7 +10,7 @@ SceneManager.change_scene_to_file("my_scene.tscn", {}, 0.5, {
 
 In this case, the loading screen has a minimum time of 0.5 seconds. If the PackedScene takes longer, it will last longer, but if it is loaded earlier, it will wait until this time has elapsed.
 
-You can also observe a fourth argument. It works the same as the second `properties` argument but this is passed to the loading screen.
+You can also observe a fourth param. It works the same as the second `properties` param but this is passed to the loading screen.
 
 # Loading Screens
 
