@@ -12,21 +12,6 @@ In this case, the loading screen has a minimum time of 0.5 seconds. If the Packe
 
 You can also observe a fourth argument. It works the same as the second `properties` argument but this is passed to the loading screen.
 
-# Appending resources
-
-You can load extra resources to pass to next scene properties. You must use `SceneManagerResourceRef` which returns the `SceneManager.append_resource` method in your `properties` dictionary values. All these classes are parsed with the resources that are loaded in the background. It supports this in `Array` and `Dictionary` values too, but it doesn't work with object properties. Since it checks all arrays and dictionaries (supporting cyclic references which are checked once) it is advisable not to include large amounts of data in the properties parameter.
-
-```gdscript
-SceneManager.change_scene_to_file("my_scene.tscn", {
-    characters = [
-        SceneManager.append_resource("my_character1.tres"),
-        SceneManager.append_resource("my_character2.tres"),
-    ],
-}, 1.0)
-```
-
-When the next scene is in the scene tree, parse `ref` with the resource and set the `characters` property. You can use `SceneManager.reset_options()` to remove options which includes to remove appended resources.
-
 # Custom loading screens
 
 You can extend `LoadingScreen` to create your amazing loading screen. You must override methods to change the behavior:
@@ -54,3 +39,18 @@ You can use your custom one by calling the `SceneManager.set_loading_screen()` m
 - `LoadingScreen.Type.ONE_SHOT`. Uses it on one load. After setting the default loading screen.
 
 So you can use `SceneManager.set_loading_screen()` in your main scene to set a default loading screen or the most efficient would be to change the value of the project setting `addons/scene_manager/loading_screen/default_scene_path`. When SceneManager is ready, it has loaded the packed scene from the setting value.
+
+# Appending resources
+
+You can load extra resources to pass to next scene properties. You must use `SceneManagerResourceRef` which returns the `SceneManager.append_resource` method in your `properties` dictionary values. All these classes are parsed with the resources that are loaded in the background. It supports this in `Array` and `Dictionary` values too, but it doesn't work with object properties. Since it checks all arrays and dictionaries (supporting cyclic references which are checked once) it is advisable not to include large amounts of data in the properties parameter.
+
+```gdscript
+SceneManager.change_scene_to_file("my_scene.tscn", {
+    characters = [
+        SceneManager.append_resource("my_character1.tres"),
+        SceneManager.append_resource("my_character2.tres"),
+    ],
+}, 1.0)
+```
+
+When the next scene is in the scene tree, parse `ref` with the resource and set the `characters` property. You can use `SceneManager.reset_options()` to remove options which includes to remove appended resources.
