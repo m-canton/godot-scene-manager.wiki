@@ -31,3 +31,5 @@ func _on_open_modal() -> void:
 func _on_modal_opened() -> void:
     print("Modal open!")
 ```
+
+Check `res://addons/scene_manager/test/modals/modals.tscn` to see an example.
