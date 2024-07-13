@@ -9,13 +9,14 @@ You should add backdrop with the screen size. When you click on backdrop, you cl
 Your scene node tree should be similar to the following:
 
 ```
-Control (scene.gd attached)
+Control (control.gd attached)
 |- MainControl (Control type)
 |- SceneManagerBackdrop (Anchor Preset: Full Rect)
    |- Modal (Control type)
 ```
 
 ```gdscript
+#control.gd
 extends Control
 
 @onready var open_button: Button = $MainControl/OpenButton
