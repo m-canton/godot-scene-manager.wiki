@@ -12,7 +12,7 @@ In this case, the loading screen has a minimum time of 0.5 seconds. If the Packe
 
 You can also observe a fourth param. It works the same as the second `properties` param but this is passed to the loading screen.
 
-With the setting `addons/scene_manager/loading_screen/print_loading_times` enabled, it prints scene loading times. This allows to see if it is really necessary to use a background loading for the scene. Also it prints appending resources times.
+With the setting `addons/scene_manager/loading_screen/print_loading_times` enabled, it prints scene loading times. This allows to see if it is really necessary to use a background loading for the scene. Also it prints appended resources times.
 
 # Loading Screens
 
