@@ -26,5 +26,8 @@ func _ready() -> void:
     open_button.pressed.connect(_on_open_modal)
 
 func _on_open_modal() -> void:
-    backdrop.open()
+    backdrop.open().finished.connect(_on_modal_opened)
+
+func _on_modal_opened() -> void:
+    print("Modal open!")
 ```
