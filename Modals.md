@@ -34,4 +34,4 @@ Check `res://addons/scene_manager/test/modals/modals.tscn` to see an example.
 
 ## Animation
 
-Backdrop start a tween to change opacity and position. Check Animation group in inspector to see all the variables.
+Backdrop start a tween to change opacity and position. Check Animation property group in inspector to see all the variables.
