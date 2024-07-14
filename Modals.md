@@ -31,3 +31,7 @@ func _on_modal_opened() -> void:
 ```
 
 Check `res://addons/scene_manager/test/modals/modals.tscn` to see an example.
+
+## Animation
+
+Backdrop start a tween to change opacity and position. Check Animation group in inspector to see all the variables.
