@@ -1,4 +1,4 @@
-Transition feature is not complete yet.
+Transition feature is not completed yet.
 
 For now, the `SceneManager.transition_start` method has been added to start a transition in the scene itself. This method requires a `SceneTransition` resource. You can find examples in `test/change_scene/transition` folder.
 
